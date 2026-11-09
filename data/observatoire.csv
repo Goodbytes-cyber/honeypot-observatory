@@ -1,91 +1,91 @@
 section,rank,label,value
 meta,,source,"GoodBytes honeypot observatory (goodbytes.fr), CC BY 4.0"
 meta,,period_start_utc,2026-09-13T12:51:28Z
-meta,,period_end_utc,2026-11-01T23:59:59Z
-meta,,open_days,44
-meta,,open_seconds,3755312
+meta,,period_end_utc,2026-11-08T23:59:59Z
+meta,,open_days,51
+meta,,open_seconds,4360112
 meta,,geoip,"DB-IP Lite 2026-11 (db-ip.com, CC BY 4.0)"
-totals,,sessions,285402
-totals,,ips,9332
-totals,,seconds_per_session,13.2
-totals,,sessions_with_commands,235993
-totals,,files,162
-totals,,deposits,5548
-totals,,deposits_url,1767
-totals,,deposits_redirect,3781
-totals,,uploads,931
-protocols,,SSH,249312
-protocols,,Telnet,36090
-countries_ips,1,US United States,1450
-countries_ips,2,CN China,1347
-countries_ips,3,KR South Korea,520
-countries_ips,4,RU Russia,496
-countries_ips,5,UA Ukraine,401
-countries_ips,6,IN India,372
-countries_ips,7,BR Brazil,317
-countries_ips,8,NL The Netherlands,316
-countries_ips,9,PK Pakistan,310
-countries_ips,10,AR Argentina,272
-countries_sessions,1,NL The Netherlands,144209
-countries_sessions,2,RU Russia,35512
-countries_sessions,3,US United States,21688
-countries_sessions,4,ID Indonesia,14146
-countries_sessions,5,FR France,14097
-countries_sessions,6,PK Pakistan,6856
-countries_sessions,7,CN China,6227
-countries_sessions,8,KR South Korea,4174
-countries_sessions,9,GB United Kingdom,3985
-countries_sessions,10,SE Sweden,3426
-networks_ips,1,AS4766 Korea Telecom,420
-networks_ips,2,AS396982 Google LLC,380
-networks_ips,3,AS4134 Chinanet,333
-networks_ips,4,AS4837 CHINA UNICOM China169 Backbone,213
-networks_ips,5,AS8075 Microsoft Corporation,197
-networks_ips,6,"AS14061 DigitalOcean, LLC",182
-networks_ips,7,AS9541 Cyber Internet Services (Private) Limited,171
-networks_ips,8,"AS137718 Beijing Volcano Engine Technology Co., Ltd.",155
-networks_ips,9,AS25369 Hydra Communications Ltd,152
-networks_ips,10,AS198364 BANATSYNC SRL,126
-networks_sessions,1,AS198364 BANATSYNC SRL,144526
+totals,,sessions,336895
+totals,,ips,10352
+totals,,seconds_per_session,12.9
+totals,,sessions_with_commands,273639
+totals,,files,199
+totals,,deposits,6369
+totals,,deposits_url,2034
+totals,,deposits_redirect,4335
+totals,,uploads,1572
+protocols,,SSH,292582
+protocols,,Telnet,44313
+countries_ips,1,US United States,1650
+countries_ips,2,CN China,1457
+countries_ips,3,KR South Korea,539
+countries_ips,4,RU Russia,535
+countries_ips,5,UA Ukraine,455
+countries_ips,6,IN India,392
+countries_ips,7,BR Brazil,374
+countries_ips,8,PK Pakistan,371
+countries_ips,9,NL The Netherlands,340
+countries_ips,10,AR Argentina,311
+countries_sessions,1,NL The Netherlands,172539
+countries_sessions,2,RU Russia,35881
+countries_sessions,3,US United States,27115
+countries_sessions,4,FR France,20186
+countries_sessions,5,ID Indonesia,14248
+countries_sessions,6,PK Pakistan,7842
+countries_sessions,7,CN China,7330
+countries_sessions,8,CH Switzerland,5137
+countries_sessions,9,GB United Kingdom,4399
+countries_sessions,10,KR South Korea,4322
+networks_ips,1,AS4766 Korea Telecom,432
+networks_ips,2,AS396982 Google LLC,426
+networks_ips,3,AS4134 Chinanet,351
+networks_ips,4,AS4837 CHINA UNICOM China169 Backbone,236
+networks_ips,5,AS8075 Microsoft Corporation,225
+networks_ips,6,AS9541 Cyber Internet Services (Private) Limited,204
+networks_ips,7,"AS14061 DigitalOcean, LLC",203
+networks_ips,8,AS25369 Hydra Communications Ltd,174
+networks_ips,9,"AS137718 Beijing Volcano Engine Technology Co., Ltd.",165
+networks_ips,10,AS198364 BANATSYNC SRL,132
+networks_sessions,1,AS198364 BANATSYNC SRL,178076
 networks_sessions,2,"AS57044 JSC ""ER-Telecom Holding""",33820
-networks_sessions,3,"AS398101 GoDaddy.com, LLC",16348
+networks_sessions,3,"AS398101 GoDaddy.com, LLC",16726
 networks_sessions,4,AS149722 Dinas Komunikasi dan Informatika Kabupaten Kepulauan Metawai,13607
-networks_sessions,5,AS47890 UNMANAGED LTD,6871
-networks_sessions,6,AS199457 SolidCore Hosting LTD,5760
-networks_sessions,7,AS4766 Korea Telecom,3657
-networks_sessions,8,AS9541 Cyber Internet Services (Private) Limited,3175
-networks_sessions,9,AS42237 w1n ltd,2435
-networks_sessions,10,AS48090 TECHOFF SRV LIMITED,2422
-credentials,1,admin / admin,6032
-credentials,2,0 / 0,4406
-credentials,3,345gs5662d34 / 345gs5662d34,2063
-credentials,4,support / support,1726
-credentials,5,root / xc3511,1361
-credentials,6,root / ,1342
-credentials,7,root / admin,1333
-credentials,8,root / vizxv,1185
-credentials,9,enable / linuxshell,1151
-credentials,10,root / 123456,1029
-credentials,11,root / 3245gs5662d34,936
-credentials,12,root / 12345,872
-credentials,13,root / 888888,796
-credentials,14,root / root,758
-credentials,15,admin / password,730
-credentials,16,root / default,691
-credentials,17,root / 54321,677
-credentials,18,root / juantech,677
-credentials,19,admin / ,675
-credentials,20,root / xmhdipc,675
-commands,1,uname -s -v -n -r -m,143914
+networks_sessions,5,AS47890 UNMANAGED LTD,7800
+networks_sessions,6,"AS14061 DigitalOcean, LLC",6480
+networks_sessions,7,AS199457 SolidCore Hosting LTD,5760
+networks_sessions,8,AS51852 Private Layer INC,5094
+networks_sessions,9,AS9541 Cyber Internet Services (Private) Limited,3811
+networks_sessions,10,AS4766 Korea Telecom,3779
+credentials,1,0 / 0,8157
+credentials,2,admin / admin,6305
+credentials,3,345gs5662d34 / 345gs5662d34,2253
+credentials,4,support / support,1939
+credentials,5,root / ,1498
+credentials,6,root / admin,1480
+credentials,7,root / xc3511,1411
+credentials,8,root / vizxv,1236
+credentials,9,enable / linuxshell,1177
+credentials,10,root / 123456,1129
+credentials,11,root / 3245gs5662d34,1015
+credentials,12,root / 12345,986
+credentials,13,root / root,853
+credentials,14,root / 888888,818
+credentials,15,admin / password,786
+credentials,16,root / default,720
+credentials,17,root / 54321,711
+credentials,18,root / xmhdipc,702
+credentials,19,root / juantech,697
+credentials,20,admin / ,691
+commands,1,uname -s -v -n -r -m,177366
 commands,2,"echo -e ""\x6F\x6B""",47354
-commands,3,sh,23362
-commands,4,shell,23318
-commands,5,system,23293
-commands,6,enable,22190
-commands,7,linuxshell,17011
-commands,8,sh .k,12220
-commands,9,"#!/bin/sh for proc_dir in /proc/*; do pid=${proc_dir##*/} result=$(ls -l ""/proc…",12210
-commands,10,/bin/busybox,8637
+commands,3,sh,24166
+commands,4,shell,24109
+commands,5,system,24093
+commands,6,enable,22965
+commands,7,linuxshell,17593
+commands,8,sh .k,13580
+commands,9,"#!/bin/sh for proc_dir in /proc/*; do pid=${proc_dir##*/} result=$(ls -l ""/proc…",13570
+commands,10,/bin/busybox,9877
 weeks,2026-W37,"start 2026-09-07, open days 1",247
 weeks,2026-W38,"start 2026-09-14, open days 7",25427
 weeks,2026-W39,"start 2026-09-21, open days 7",49288
@@ -94,9 +94,10 @@ weeks,2026-W41,"start 2026-10-05, open days 7",40181
 weeks,2026-W42,"start 2026-10-12, open days 7",86248
 weeks,2026-W43,"start 2026-10-19, open days 1",4452
 weeks,2026-W44,"start 2026-10-26, open days 7",38363
-malware_families_files,1,Mirai,90
-malware_families_files,2,Gafgyt,5
-malware_families_files,3,Prometei,1
-malware_families_files,4,Ngioweb,1
-malware_families_files,,"known, no family",29
-malware_families_files,,unknown to MalwareBazaar,36
+weeks,2026-W45,"start 2026-11-02, open days 7",51493
+malware_families_files,1,Mirai,115
+malware_families_files,2,Gafgyt,7
+malware_families_files,3,Ngioweb,1
+malware_families_files,4,Prometei,1
+malware_families_files,,"known, no family",32
+malware_families_files,,unknown to MalwareBazaar,43
