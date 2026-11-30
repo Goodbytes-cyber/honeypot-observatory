@@ -1,91 +1,91 @@
 section,rank,label,value
 meta,,source,"GoodBytes honeypot observatory (goodbytes.fr), CC BY 4.0"
 meta,,period_start_utc,2026-09-13T12:51:28Z
-meta,,period_end_utc,2026-11-22T23:59:59Z
-meta,,open_days,65
-meta,,open_seconds,5569712
+meta,,period_end_utc,2026-11-29T23:59:59Z
+meta,,open_days,72
+meta,,open_seconds,6174512
 meta,,geoip,"DB-IP Lite 2026-11 (db-ip.com, CC BY 4.0)"
-totals,,sessions,411945
-totals,,ips,12492
-totals,,seconds_per_session,13.5
-totals,,sessions_with_commands,331602
-totals,,files,225
-totals,,deposits,7829
-totals,,deposits_url,2193
-totals,,deposits_redirect,5636
-totals,,uploads,1781
-protocols,,SSH,359065
-protocols,,Telnet,52880
-countries_ips,1,US United States,2087
-countries_ips,2,CN China,1647
-countries_ips,3,RU Russia,653
-countries_ips,4,KR South Korea,627
-countries_ips,5,UA Ukraine,564
-countries_ips,6,PK Pakistan,472
-countries_ips,7,IN India,448
-countries_ips,8,BR Brazil,436
-countries_ips,9,AR Argentina,397
-countries_ips,10,NL The Netherlands,395
-countries_sessions,1,NL The Netherlands,216395
-countries_sessions,2,RU Russia,36381
-countries_sessions,3,US United States,30178
-countries_sessions,4,FR France,29871
-countries_sessions,5,ID Indonesia,14430
-countries_sessions,6,PK Pakistan,10184
-countries_sessions,7,CN China,9142
-countries_sessions,8,CH Switzerland,7660
-countries_sessions,9,KR South Korea,5268
-countries_sessions,10,GB United Kingdom,5232
-networks_ips,1,AS4766 Korea Telecom,506
-networks_ips,2,AS396982 Google LLC,499
-networks_ips,3,AS4134 Chinanet,389
-networks_ips,4,AS8075 Microsoft Corporation,289
-networks_ips,5,AS4837 CHINA UNICOM China169 Backbone,274
-networks_ips,6,AS9541 Cyber Internet Services (Private) Limited,272
-networks_ips,7,"AS14061 DigitalOcean, LLC",254
-networks_ips,8,AS25369 Hydra Communications Ltd,220
-networks_ips,9,"AS137718 Beijing Volcano Engine Technology Co., Ltd.",184
-networks_ips,10,"AS398324 Censys, Inc.",161
-networks_sessions,1,AS198364 BANATSYNC SRL,228112
+totals,,sessions,450627
+totals,,ips,13706
+totals,,seconds_per_session,13.7
+totals,,sessions_with_commands,361441
+totals,,files,241
+totals,,deposits,8570
+totals,,deposits_url,2271
+totals,,deposits_redirect,6299
+totals,,uploads,1788
+protocols,,SSH,394275
+protocols,,Telnet,56352
+countries_ips,1,US United States,2297
+countries_ips,2,CN China,1808
+countries_ips,3,RU Russia,732
+countries_ips,4,KR South Korea,675
+countries_ips,5,UA Ukraine,610
+countries_ips,6,PK Pakistan,519
+countries_ips,7,BR Brazil,481
+countries_ips,8,IN India,475
+countries_ips,9,NL The Netherlands,423
+countries_ips,10,AR Argentina,420
+countries_sessions,1,NL The Netherlands,242520
+countries_sessions,2,RU Russia,36667
+countries_sessions,3,FR France,32585
+countries_sessions,4,US United States,31188
+countries_sessions,5,ID Indonesia,14513
+countries_sessions,6,PK Pakistan,11178
+countries_sessions,7,CN China,10388
+countries_sessions,8,CH Switzerland,8113
+countries_sessions,9,SE Sweden,5838
+countries_sessions,10,AD Andorra,5829
+networks_ips,1,AS4766 Korea Telecom,543
+networks_ips,2,AS396982 Google LLC,533
+networks_ips,3,AS4134 Chinanet,419
+networks_ips,4,AS8075 Microsoft Corporation,316
+networks_ips,5,AS4837 CHINA UNICOM China169 Backbone,304
+networks_ips,6,AS9541 Cyber Internet Services (Private) Limited,301
+networks_ips,7,"AS14061 DigitalOcean, LLC",286
+networks_ips,8,AS25369 Hydra Communications Ltd,249
+networks_ips,9,"AS137718 Beijing Volcano Engine Technology Co., Ltd.",200
+networks_ips,10,"AS398324 Censys, Inc.",175
+networks_sessions,1,AS198364 BANATSYNC SRL,254322
 networks_sessions,2,"AS57044 JSC ""ER-Telecom Holding""",33820
-networks_sessions,3,"AS398101 GoDaddy.com, LLC",17249
+networks_sessions,3,"AS398101 GoDaddy.com, LLC",17333
 networks_sessions,4,AS149722 Dinas Komunikasi dan Informatika Kabupaten Kepulauan Metawai,13607
-networks_sessions,5,AS47890 UNMANAGED LTD,11097
-networks_sessions,6,AS51852 Private Layer INC,7611
-networks_sessions,7,"AS14061 DigitalOcean, LLC",7232
-networks_sessions,8,AS199457 SolidCore Hosting LTD,5760
-networks_sessions,9,AS9541 Cyber Internet Services (Private) Limited,5308
-networks_sessions,10,AS48090 TECHOFF SRV LIMITED,5094
-credentials,1,0 / 0,11728
-credentials,2,admin / admin,8013
-credentials,3,345gs5662d34 / 345gs5662d34,2397
-credentials,4,support / support,2334
-credentials,5,root / admin,1806
-credentials,6,root / ,1713
-credentials,7,root / xc3511,1491
-credentials,8,root / root,1422
-credentials,9,root / 123456,1315
-credentials,10,root / vizxv,1299
-credentials,11,enable / linuxshell,1226
-credentials,12,root / 12345,1154
-credentials,13,root / 3245gs5662d34,1111
-credentials,14,rootssssss23424123123 / rootssssss23424123123,1099
-credentials,15,root / root3245gs5662d34111111111,883
-credentials,16,admin / password,877
-credentials,17,root / 888888,859
-credentials,18,root / 1234,835
-credentials,19,admin / ,835
-credentials,20,root / default,792
-commands,1,uname -s -v -n -r -m,226665
+networks_sessions,5,AS47890 UNMANAGED LTD,12875
+networks_sessions,6,AS51852 Private Layer INC,8063
+networks_sessions,7,"AS14061 DigitalOcean, LLC",7602
+networks_sessions,8,AS9541 Cyber Internet Services (Private) Limited,6033
+networks_sessions,9,AS199457 SolidCore Hosting LTD,5761
+networks_sessions,10,AS48090 TECHOFF SRV LIMITED,5669
+credentials,1,0 / 0,12755
+credentials,2,admin / admin,8901
+credentials,3,support / support,2507
+credentials,4,345gs5662d34 / 345gs5662d34,2439
+credentials,5,root / admin,1879
+credentials,6,root / ,1770
+credentials,7,root / root,1588
+credentials,8,root / xc3511,1516
+credentials,9,rootssssss23424123123 / rootssssss23424123123,1435
+credentials,10,root / 123456,1388
+credentials,11,root / root3245gs5662d34111111111,1338
+credentials,12,root / vizxv,1327
+credentials,13,enable / linuxshell,1238
+credentials,14,root / 12345,1215
+credentials,15,root / 3245gs5662d34,1142
+credentials,16,admin / password,926
+credentials,17,root / 1234,893
+credentials,18,root / 888888,873
+credentials,19,admin / ,847
+credentials,20,root / default,818
+commands,1,uname -s -v -n -r -m,252701
 commands,2,"echo -e ""\x6F\x6B""",47354
-commands,3,sh,26529
-commands,4,shell,26457
-commands,5,system,26432
-commands,6,enable,25315
-commands,7,linuxshell,18550
-commands,8,sh .k,14670
-commands,9,"#!/bin/sh for proc_dir in /proc/*; do pid=${proc_dir##*/} result=$(ls -l ""/proc…",14650
-commands,10,/bin/busybox,10545
+commands,3,sh,27635
+commands,4,shell,27540
+commands,5,system,27538
+commands,6,enable,26417
+commands,7,linuxshell,18856
+commands,8,sh .k,15000
+commands,9,"#!/bin/sh for proc_dir in /proc/*; do pid=${proc_dir##*/} result=$(ls -l ""/proc…",14970
+commands,10,/bin/busybox,10669
 weeks,2026-W37,"start 2026-09-07, open days 1",247
 weeks,2026-W38,"start 2026-09-14, open days 7",25427
 weeks,2026-W39,"start 2026-09-21, open days 7",49288
@@ -97,98 +97,101 @@ weeks,2026-W44,"start 2026-10-26, open days 7",38363
 weeks,2026-W45,"start 2026-11-02, open days 7",51493
 weeks,2026-W46,"start 2026-11-09, open days 7",37571
 weeks,2026-W47,"start 2026-11-16, open days 7",37479
-malware_families_files,1,Mirai,130
+weeks,2026-W48,"start 2026-11-23, open days 7",38682
+malware_families_files,1,Mirai,142
 malware_families_files,2,Gafgyt,7
-malware_families_files,3,CoinMiner,1
+malware_families_files,3,BotenaGo,3
 malware_families_files,4,Ngioweb,1
-malware_families_files,5,Prometei,1
+malware_families_files,5,CoinMiner,1
+malware_families_files,6,Prometei,1
 malware_families_files,,"known, no family",37
-malware_families_files,,unknown to MalwareBazaar,48
+malware_families_files,,unknown to MalwareBazaar,49
 web_meta,,period_start_utc,2026-11-02T16:17:41Z
-web_meta,,period_end_utc,2026-11-22T23:59:59Z
-web_meta,,open_days,21
-web_meta,,open_seconds,1755739
-web_totals,,requests,175262
-web_totals,,ips,3285
-web_totals,,seconds_per_request,10.0
-web_totals,,logins,130307
-web_totals,,login_ips,35
-web_totals,,vpn_requests,156890
-web_totals,,site_requests,17978
-web_totals,,citrix_requests,394
-web_totals,,ua_browser,163822
-web_totals,,ua_none,1849
-web_targets_requests,1,Credentials tried on the VPN page,130188
-web_targets_ips,1,Credentials tried on the VPN page,22
-web_targets_requests,2,Known flaws (CVEs) and exploit payloads,1606
-web_targets_ips,2,Known flaws (CVEs) and exploit payloads,83
-web_targets_requests,3,SSL VPN login page,12209
-web_targets_ips,3,SSL VPN login page,1355
-web_targets_requests,4,"Citrix gateway (portal, recon)",487
-web_targets_ips,4,"Citrix gateway (portal, recon)",189
-web_targets_requests,5,"Secret files (.env, .git, keys)",9396
-web_targets_ips,5,"Secret files (.env, .git, keys)",165
-web_targets_requests,6,WordPress,1889
-web_targets_ips,6,WordPress,471
-web_targets_requests,7,Admin interfaces,1331
-web_targets_ips,7,Admin interfaces,175
-web_targets_requests,8,"Cameras, routers, IoT devices",145
-web_targets_ips,8,"Cameras, routers, IoT devices",83
-web_targets_requests,9,"AI servers (MCP, models)",455
-web_targets_ips,9,"AI servers (MCP, models)",206
-web_targets_requests,10,"Home page, robots.txt, favicon (recon)",4660
-web_targets_ips,10,"Home page, robots.txt, favicon (recon)",1631
-web_targets_requests,11,Other paths (exploration),12896
-web_targets_ips,11,Other paths (exploration),909
-web_cves_requests,1,CVE-2021-36260 Hikvision cameras: command injection,707
-web_cves_requests,2,CVE-2017-9841 PHPUnit: remote code execution,304
-web_cves_requests,3,CVE-2021-41773 Apache 2.4.49: path traversal,19
-web_cves_requests,4,CVE-2024-4577 PHP-CGI on Windows: argument injection,14
-web_cves_requests,5,CVE-2018-13379 FortiOS SSL VPN: file read,10
-web_cves_requests,6,CVE-2018-20062 ThinkPHP: remote code execution,10
-web_cves_requests,7,CVE-2022-40684 FortiOS: authentication bypass,10
-web_cves_requests,8,CVE-2018-10561 GPON routers: authentication bypass,3
-web_cves_requests,9,CVE-2025-5777 Citrix NetScaler (Citrix Bleed 2): memory disclosure,2
-web_usernames,1,administrator,4239
-web_usernames,2,user,2219
-web_usernames,3,admin,1933
-web_usernames,4,fortiuser,1190
-web_usernames,5,administrador,618
-web_usernames,6,usuario,559
-web_usernames,7,test,474
-web_usernames,8,scanner,329
-web_usernames,9,userforti,318
-web_usernames,10,scan,254
-web_tools,1,curl,3636
-web_tools,2,Go-http-client,1894
-web_tools,3,WebSiphon,723
-web_tools,4,Hello,665
-web_tools,5,l9explore,522
-web_tools,6,python-requests,458
-web_tools,7,visionheight.com,401
-web_tools,8,Python,323
-web_tools,9,libredtail-http,270
-web_tools,10,VantageResearchScanner,116
-web_countries_ips,1,US United States,1709
-web_countries_ips,2,NL The Netherlands,329
-web_countries_ips,3,DE Germany,315
-web_countries_ips,4,GB United Kingdom,158
-web_countries_ips,5,BE Belgium,153
-web_countries_ips,6,FR France,93
-web_countries_ips,7,CA Canada,61
-web_countries_ips,8,CN China,56
-web_countries_ips,9,HK Hong Kong,55
-web_countries_ips,10,PK Pakistan,38
-web_networks_ips,1,AS396982 Google LLC,469
-web_networks_ips,2,"AS14061 DigitalOcean, LLC",289
-web_networks_ips,3,AS25369 Hydra Communications Ltd,242
-web_networks_ips,4,AS8075 Microsoft Corporation,228
-web_networks_ips,5,"AS398324 Censys, Inc.",160
-web_networks_ips,6,AS6939 Hurricane Electric LLC,157
-web_networks_ips,7,AS43515 Google Ireland Limited,139
-web_networks_ips,8,"AS14618 Amazon.com, Inc.",126
-web_networks_ips,9,"AS63949 Akamai Technologies, Inc.",113
-web_networks_ips,10,"AS22168 The Shadowserver Foundation, Inc.",95
+web_meta,,period_end_utc,2026-11-29T23:59:59Z
+web_meta,,open_days,28
+web_meta,,open_seconds,2360539
+web_totals,,requests,364007
+web_totals,,ips,4328
+web_totals,,seconds_per_request,6.5
+web_totals,,logins,289637
+web_totals,,login_ips,43
+web_totals,,vpn_requests,327622
+web_totals,,site_requests,35551
+web_totals,,citrix_requests,834
+web_totals,,ua_browser,340715
+web_totals,,ua_none,2061
+web_targets_requests,1,Credentials tried on the VPN page,289253
+web_targets_ips,1,Credentials tried on the VPN page,26
+web_targets_requests,2,Known flaws (CVEs) and exploit payloads,2778
+web_targets_ips,2,Known flaws (CVEs) and exploit payloads,102
+web_targets_requests,3,SSL VPN login page,18835
+web_targets_ips,3,SSL VPN login page,1739
+web_targets_requests,4,"Citrix gateway (portal, recon)",816
+web_targets_ips,4,"Citrix gateway (portal, recon)",301
+web_targets_requests,5,"Secret files (.env, .git, keys)",14050
+web_targets_ips,5,"Secret files (.env, .git, keys)",234
+web_targets_requests,6,WordPress,2596
+web_targets_ips,6,WordPress,686
+web_targets_requests,7,Admin interfaces,2250
+web_targets_ips,7,Admin interfaces,225
+web_targets_requests,8,"Cameras, routers, IoT devices",200
+web_targets_ips,8,"Cameras, routers, IoT devices",116
+web_targets_requests,9,"AI servers (MCP, models)",570
+web_targets_ips,9,"AI servers (MCP, models)",218
+web_targets_requests,10,"Home page, robots.txt, favicon (recon)",7551
+web_targets_ips,10,"Home page, robots.txt, favicon (recon)",2158
+web_targets_requests,11,Other paths (exploration),25108
+web_targets_ips,11,Other paths (exploration),1293
+web_cves_requests,1,CVE-2021-36260 Hikvision cameras: command injection,898
+web_cves_requests,2,CVE-2017-9841 PHPUnit: remote code execution,436
+web_cves_requests,3,CVE-2022-40684 FortiOS: authentication bypass,42
+web_cves_requests,4,CVE-2021-41773 Apache 2.4.49: path traversal,38
+web_cves_requests,5,CVE-2024-4577 PHP-CGI on Windows: argument injection,30
+web_cves_requests,6,CVE-2018-13379 FortiOS SSL VPN: file read,18
+web_cves_requests,7,CVE-2018-20062 ThinkPHP: remote code execution,14
+web_cves_requests,8,CVE-2018-10561 GPON routers: authentication bypass,6
+web_cves_requests,9,CVE-2025-5777 Citrix NetScaler (Citrix Bleed 2): memory disclosure,3
+web_usernames,1,administrator,8342
+web_usernames,2,admin,5218
+web_usernames,3,user,3530
+web_usernames,4,fortiuser,2215
+web_usernames,5,vpn,1846
+web_usernames,6,adminvpn,1628
+web_usernames,7,userforti,1395
+web_usernames,8,administrador,1119
+web_usernames,9,test,1011
+web_usernames,10,usuario,910
+web_tools,1,curl,11085
+web_tools,2,Go-http-client,4607
+web_tools,3,Hello,1218
+web_tools,4,WebSiphon,723
+web_tools,5,python-requests,613
+web_tools,6,visionheight.com,554
+web_tools,7,l9explore,522
+web_tools,8,Python,470
+web_tools,9,libredtail-http,366
+web_tools,10,fasthttp,163
+web_countries_ips,1,US United States,2259
+web_countries_ips,2,NL The Netherlands,412
+web_countries_ips,3,DE Germany,360
+web_countries_ips,4,BE Belgium,202
+web_countries_ips,5,GB United Kingdom,197
+web_countries_ips,6,FR France,123
+web_countries_ips,7,CN China,105
+web_countries_ips,8,HK Hong Kong,75
+web_countries_ips,9,CA Canada,70
+web_countries_ips,10,SG Singapore,45
+web_networks_ips,1,AS396982 Google LLC,657
+web_networks_ips,2,"AS14061 DigitalOcean, LLC",383
+web_networks_ips,3,AS8075 Microsoft Corporation,316
+web_networks_ips,4,AS25369 Hydra Communications Ltd,261
+web_networks_ips,5,"AS398324 Censys, Inc.",202
+web_networks_ips,6,AS43515 Google Ireland Limited,186
+web_networks_ips,7,AS6939 Hurricane Electric LLC,184
+web_networks_ips,8,"AS14618 Amazon.com, Inc.",156
+web_networks_ips,9,"AS22168 The Shadowserver Foundation, Inc.",126
+web_networks_ips,10,"AS63949 Akamai Technologies, Inc.",118
 web_weeks,2026-W45,"start 2026-11-02, open days 7, ips 1104",9960
 web_weeks,2026-W46,"start 2026-11-09, open days 7, ips 1381",21550
 web_weeks,2026-W47,"start 2026-11-16, open days 7, ips 1632",143752
+web_weeks,2026-W48,"start 2026-11-23, open days 7, ips 1783",188745
